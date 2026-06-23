@@ -24,7 +24,7 @@ https://github.com/WuDH2000/CrossMamba
 
 ### Reconstruction
 
-The reconstruction-related implementation is adapted from:
+The Reconstruction-related implementation is adapted from:
 
 https://github.com/uzh-rpg/rpg_e2vid
 
