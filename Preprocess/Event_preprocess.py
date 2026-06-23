@@ -271,7 +271,7 @@ def process_one_subject(bag_file, video_file, excel_path, template_path, output_
 
 
 # if __name__ == "__main__":
-#     parser = argparse.ArgumentParser(description='Evaluating a trained network')
+#     parser = argparse.ArgumentParser(description=' ')
 #     set_inference_options(parser)
 #     args = parser.parse_args()
 
