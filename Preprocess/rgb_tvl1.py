@@ -91,5 +91,4 @@ def process_crop_sequence(crop_dir, output_dir):
 
         os_flow_img = calc_os_flow(start_img, apex_img, x, y)
 
-        # 保存结果
         np.save(os.path.join(seg_output_dir, "features.npy"), os_flow_img)
