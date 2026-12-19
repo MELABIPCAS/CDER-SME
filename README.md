@@ -1,6 +1,6 @@
 # CDER-SME
 
-Official implementation for the paper
+Official implementation for the paper：
 
 **CDER-SME: A Cross-Device Event-RGB Micro-Expression Dataset under Multi-Level Stress Induction**
 
